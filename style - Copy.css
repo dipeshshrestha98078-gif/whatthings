@@ -1,0 +1,204 @@
+body{
+  font-family: Arial, "Helvetica Neue", Arial, Helvetica, sans-serif, sans-serif;
+  margin: 10px;
+  padding: 10px;
+  background-color: beige;
+}
+header{
+  background-color:burlywood;
+  color: blue;
+  padding: 20px;
+  text-align: center;
+}
+header h1{margin: 0;
+  color: aquamarine;
+}
+header h3{
+  margin: 3;
+  color: rgb(254, 255, 240);
+}
+section{
+  border: solid;
+  border-color: aqua;
+  margin: 20px;
+}
+section h2{ margin-bottom: 0;
+  color: aqua;
+}
+section#about p{
+  margin: 40px;
+  color: rgb(19, 240, 78);
+}
+section#education h2{
+  margin: 40px;
+  color: rgb(240, 19, 23);
+}
+section#education th{
+  margin: 40px;
+  color: rgb(67, 19, 240);
+}
+section#education tr{
+  margin: 40px;
+  color: rgb(34, 19, 240);
+}
+section#education {
+  background-color: #110aec;
+  border-radius: 10px;}
+section#student-information tr{
+  margin: 40px;
+  color: rgb(19, 155, 240);
+}
+section#student-information h2{
+  margin: 10px;
+  color: rgb(129, 19, 240);
+}
+section#student-information th{
+  margin: 50px;
+  color: rgb(19, 240, 144);
+}
+section#student-information{
+  background-color: #cfe90a;
+  margin: 50px;
+  color: rgb(195, 181, 183);
+}
+section#skills li{
+  margin: 10px;
+  color: rgb(240, 19, 52);
+}
+section#skills li{
+  margin: 10px;
+  color: rgb(240, 19, 52);
+}
+section#skills{
+  background-color: #99c0e1;
+  margin: 10px;
+  color: rgb(240, 19, 52);
+}
+section#skills h2{
+  margin: 10px;
+  color: rgb(19, 240, 148);
+}
+section#projects h2{
+  margin: 10px;
+  color: rgb(111, 19, 240);
+}
+section#projects{
+  background-color: aqua;
+  margin: 10px;
+  color: rgb(111, 19, 240);
+}
+section#projects p{
+  margin: 10px;
+  color: rgb(240, 122, 19);
+}
+section#hobbies{
+  margin: 10px;
+  color: rgb(19, 203, 240);
+}
+section#hobbies h2{
+  margin: 10px;
+  color: rgb(174, 240, 19);
+}
+section#hobbies{
+  background-color: aliceblue;
+  margin: 10px;
+  color: rgb(174, 240, 19);
+}
+section#achievements h2{
+  margin: 10px;
+  color: rgb(240, 19, 26);
+}
+section#achievements{
+  margin: 10px;
+  color: rgb(19, 240, 30);
+}
+img{
+  max-width: 300px;
+  height: 300px;
+  display: block;
+  margin: 0;
+}
+nav a{
+  background-color: rgb(13, 244, 47);
+  text-align: center;
+  margin: 10px;
+  padding: 10px;
+  text-decoration: none;
+  border-radius: 8px;
+}
+&:hover{
+  background-color: aqua;
+  color: blue;
+}
+
+fieldset{
+  margin-top: 15px;
+  padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border-color: #99c0e1;
+    
+}
+table th,
+table td {
+    border: 1px solid #9bccf4;
+    color : #cfe90a;
+    padding: 8px;
+    text-align: left;
+}
+footer  {
+    color: #fff;
+    text-decoration: none;
+    background-color: #e90a0a;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-align: center;
+}
+section#education caption {
+    font-size: 14px;
+    color: #e9de0b;
+    margin-top: 5px;
+    
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+input[type="date"], select,textarea {
+    width: 100%;    }
+
+fieldset {
+    border: 1px solid #efbfbf;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+button {
+    background-color: #0ae946;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    &:hover {
+        background-color: #fff;
+        color: #e90a0a;
+    }
+}
+section#Education Histor caption {
+    font-size: 14px;
+    color: #0be946;
+    margin-top: 5px;
+}
+ection#caption Student Course and Campus Information{
+    font-size: 14px;
+    color: #0be946;
+      margin-top: 5px;}
+
+
+
+
